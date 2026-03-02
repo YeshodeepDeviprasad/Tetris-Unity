@@ -1,0 +1,364 @@
+fileFormatVersion: 2
+guid: 9afc99c56f06fab49830ede8e74d03de
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2034752156231164604
+    second: "\u2014Pngtree\u2014game over with glitch effect_6047619_0"
+  - first:
+      213: 3829963954815033339
+    second: "\u2014Pngtree\u2014game over with glitch effect_6047619_1"
+  - first:
+      213: -7722960217764414199
+    second: "\u2014Pngtree\u2014game over with glitch effect_6047619_2"
+  - first:
+      213: 3387711002640563757
+    second: "\u2014Pngtree\u2014game over with glitch effect_6047619_3"
+  - first:
+      213: 5113076008462518871
+    second: "\u2014Pngtree\u2014game over with glitch effect_6047619_4"
+  - first:
+      213: 2701524856098623110
+    second: "\u2014Pngtree\u2014game over with glitch effect_6047619_5"
+  - first:
+      213: 4765596668086754689
+    second: "\u2014Pngtree\u2014game over with glitch effect_6047619_6"
+  - first:
+      213: -3221839552932838354
+    second: "\u2014Pngtree\u2014game over with glitch effect_6047619_7"
+  - first:
+      213: 248335888872703661
+    second: "\u2014Pngtree\u2014game over with glitch effect_6047619_8"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014game over with glitch effect_6047619_0"
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 697
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44d91e9c1bb13c3e0800000000000000
+      internalID: -2034752156231164604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014game over with glitch effect_6047619_1"
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 549
+        width: 326
+        height: 307
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bffdc45cce3c62530800000000000000
+      internalID: 3829963954815033339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014game over with glitch effect_6047619_2"
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 541
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90dbda5999882d490800000000000000
+      internalID: -7722960217764414199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014game over with glitch effect_6047619_3"
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 544
+        width: 37
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2eb2124531930f20800000000000000
+      internalID: 3387711002640563757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014game over with glitch effect_6047619_4"
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 531
+        width: 90
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75a0bf91a8b45f640800000000000000
+      internalID: 5113076008462518871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014game over with glitch effect_6047619_5"
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 399
+        width: 550
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68e85a71b8ebd7520800000000000000
+      internalID: 2701524856098623110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014game over with glitch effect_6047619_6"
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 399
+        width: 501
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18d9810abecc22240800000000000000
+      internalID: 4765596668086754689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014game over with glitch effect_6047619_7"
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 376
+        width: 90
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2482242ff9b943d0800000000000000
+      internalID: -3221839552932838354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u2014Pngtree\u2014game over with glitch effect_6047619_8"
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 344
+        width: 37
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da60d39dc24427300800000000000000
+      internalID: 248335888872703661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "\u2014Pngtree\u2014game over with glitch effect_6047619_0": -2034752156231164604
+      "\u2014Pngtree\u2014game over with glitch effect_6047619_1": 3829963954815033339
+      "\u2014Pngtree\u2014game over with glitch effect_6047619_2": -7722960217764414199
+      "\u2014Pngtree\u2014game over with glitch effect_6047619_3": 3387711002640563757
+      "\u2014Pngtree\u2014game over with glitch effect_6047619_4": 5113076008462518871
+      "\u2014Pngtree\u2014game over with glitch effect_6047619_5": 2701524856098623110
+      "\u2014Pngtree\u2014game over with glitch effect_6047619_6": 4765596668086754689
+      "\u2014Pngtree\u2014game over with glitch effect_6047619_7": -3221839552932838354
+      "\u2014Pngtree\u2014game over with glitch effect_6047619_8": 248335888872703661
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
